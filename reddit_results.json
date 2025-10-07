@@ -1,0 +1,335 @@
+{
+  "subreddit": "dataengineering",
+  "fetched_at": "2025-10-07T04:58:04Z",
+  "posts": [
+    {
+      "title": "How do you actually use dbt in your daily work?",
+      "author": "LongCalligrapher2544",
+      "upvotes": null,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1o03svz/how_do_you_actually_use_dbt_in_your_daily_work/",
+      "posted_at": "2025-10-07T03:15:56+00:00",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "You can find a list of community-submitted learning resources here: https://dataengineering.wiki/Learning+Resources\n\nI am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+          "upvotes": null,
+          "replies": []
+        },
+        {
+          "author": "de-ka",
+          "text": "In our case we use it for different purposes simultaneously.\n\n1- we combine data from different sources with similar schema (+clean up and test) and domain-related.\n\n2- we automate materializations for faster querying using crons.\n\n3- we use it for staging data for our presentation layer, so we have version control over the views we use in our dashboards.\n\nHope this helps!\n\nPS: I found value in looking for dbt repos. That gave me an idea of how people was using the tool + their docs",
+          "upvotes": 2,
+          "replies": []
+        },
+        {
+          "author": "ImpressiveProgress43",
+          "text": "I don't want to go into too much detail but I've been using it for a few years and I prefer using it over other architectures. Modeling is straightforward, custom tests are super easy and macros are amazing. Exposures are good, especially if you wouldn't have a good way to track lineage otherwise. I've been testing using dbt features to help agentic AI. I haven't used it for snapshots or seeds.\n\nYou can build DAGs to trigger dbt model builds which can be nice if different analysts need to trigger different pipelines.\n\nStrictly speaking you can do all this in pure python, but the dbt features have made it really easy for me to migrate pipelines and simplify use cases where I need to mix DDL and DML into DML + macros.",
+          "upvotes": 1,
+          "replies": [
+            {
+              "author": "LongCalligrapher2544",
+              "text": "Awesome , thanks , so in what exactly you recommend me to focus on when it comes to learn dbt? Was there any resources that helped you?",
+              "upvotes": 0
+            }
+          ]
+        },
+        {
+          "author": "shittyfuckdick",
+          "text": "just download the jaffleshop repo and try it yourself. dbt is really intuitive and probably the best tool for transformations in data engineering. and yes i use all those features you mentioned.",
+          "upvotes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "🚀Agentic Data Engineering is LIVE! Meet Otto, the agent making Data Engineering delightful.",
+      "author": "ascend-io",
+      "upvotes": 1,
+      "url": "https://alb.reddit.com/cr?za=S4A6wd4Pm9elFIzvBfpM0BhGa56UMiQ_J4GcfZMlKD09mqa8j_SDqlCxKtPlu1-lSoIYUdCM6CQo25aQtc4jSiJ9oMZIH1CCk7Jzks_3Wcb7rDi-OkdGr_vm8FRnmN-jqnTofwrdKTyfE0LpKk_8kM7KjpgVlvsQJNx6nSgqoL1EVjX4Mr40pr0nPBdibOxTD5uVQb6z1ESN-H0b2z6bIyP2BEIMFo1aQb2RMfIBbBfP8UatXWKFP0NCKOUocLO4TpUtpPRje3QDy-_3Fb6KTa82YOl2ZtDs_KX94-CpFtVqvgs7bQcqm06TTbU6vqe4UyT7eU64VMM9IpdP4EyQ7YFPNITVxSd2u_e7lpqdQlVv4L35MbrXZ7gFv-gCtwIz5KnHcn3GjE51e1w2lNLXrW6OZsU6DRLbLaHEP38Xsv4F6S8t_3DmhZYbP_ELf98BlRH80ysPK_gHm7JkOhezjUtP7_YN7swFIxuO2-_gA2weieu-YEROQMK8hrZ9vxK_z5Zm6iQHt42uucAkGT73eTC9nAiMeZfpY2MZHBeXAeoXkBYtGjCiwkntg8qYCjcbuiJS0HGgMEjm-0Hmq4hRcnUXOLgC46SfpI2QAmiMAYmmGmp2V67t88SpiglWDsXRbYJaW_PxWeidtZeZuCWIxPpmzhZC4HJMyQ8V2qlnpQIMf_RQo1_j8YPg3c3E&zp=3EAeZsnsr7nlyW9xguroEhB9hLmSrjp3_sagRgDj1vofgpXZ8B8oTwIfAQ7Ty4h1YAgBsifLWkh8BXerLs1xx3RN8kCPyLdK4BP5GD2iZGmyviQbHH2kaj0eNZQrwcxeTrjflQ-9TOYsy9o1J3a9GWqjzyKq4iynHZEDCDUKB7uOa-r4MLrI7QcUZbhtZfjpZ8oU4oDl6tit3bj2_w1xw4moSD6sJl9f0aa_He_xnlxGHzshNxAhGkQ0QcqnqVZSjtjw20giYCGimF3e0AMmgiRQWC_zmPdRto1nk6nHD1ktfZfS4hcvp3-GeT4tIJ3P5A",
+      "posted_at": null,
+      "comments": []
+    },
+    {
+      "title": "Will Data Engineer/Analyst die?",
+      "author": "NoGanache5113",
+      "upvotes": null,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1o03iht/will_data_engineeranalyst_die/",
+      "posted_at": "2025-10-07T03:01:21+00:00",
+      "comments": [
+        {
+          "author": "airoscar",
+          "text": "There will be only one engineer left, the engineer, who does it all.",
+          "upvotes": 31,
+          "replies": [
+            {
+              "author": "IDoCodingStuffs",
+              "text": "There can be only one",
+              "upvotes": 0
+            }
+          ]
+        },
+        {
+          "author": "Ok-Recover977",
+          "text": "we're all gonna die",
+          "upvotes": 30,
+          "replies": []
+        },
+        {
+          "author": "tommy_chillfiger",
+          "text": "Dude the sun is going to explode someday",
+          "upvotes": 12,
+          "replies": []
+        },
+        {
+          "author": "DataIron",
+          "text": "I think some of you lack experience. Neither are dying.",
+          "upvotes": 5,
+          "replies": []
+        },
+        {
+          "author": "PossibilityRegular21",
+          "text": "We are all slaves brother",
+          "upvotes": 2,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "I can’t* understand the hype on Snowflake",
+      "author": "NoGanache5113",
+      "upvotes": null,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1o03g0b/i_cant_understand_the_hype_on_snowflake/",
+      "posted_at": "2025-10-07T02:57:58+00:00",
+      "comments": [
+        {
+          "author": "MonochromeDinosaur",
+          "text": "It’s the convenience. Also almost every data warehouse that’s plug and play is vendor lock or you pay the burden by having to self host and maintain.\n\nI previously worked at places that used BQ and another that used Redshift and one that used a long-lived self hosted spark cluster + Athena. They were all extremely inconvenient in some annoying way.\n\nSnowflake user experience is top notch. My most recent job is fully invested into snowflake and it’s so smooth to work with I don’t think I’d take a job maintaining any other kind of warehouse after this. Every headache I’ve ever had with other offerings has a convenient solution in snowflake and I haven’t had to spend almost any engineering time on maintenance, and it’s extremely fast to boot.\n\nSo yes you pay the cost for the convenience but it’s the best UX I’ve ever had with a DWH. It’s 100% worth it.",
+          "upvotes": 45,
+          "replies": [
+            {
+              "author": "tytds",
+              "text": "Explain how BQ is inconvenient?",
+              "upvotes": 11
+            }
+          ]
+        },
+        {
+          "author": "adiyo011",
+          "text": "What are you comparing it in terms of other data data platforms in which you think it's overhyped? You seem to be trying to make a point but I feel like you need to elaborate.\n\nI think there's a difference in stating that there's big marketing pushes behind it, making it seem like it's saving the world (they're spending a lot of money on wooing management of companies) and it being the top dog in its space. I think both can be true.",
+          "upvotes": 7,
+          "replies": []
+        },
+        {
+          "author": "aacreans",
+          "text": "As someone who went from a company running on-prem data warehouses to one that uses snowflake, I really could care less about the features, the biggest positive for me is that it just straight up works.",
+          "upvotes": 5,
+          "replies": []
+        },
+        {
+          "author": "kayakdawg",
+          "text": "this post would have made a lot more sense 2+ years ago before snowflake had a yuge stock price correction and they released a ton of solutions around ml, governance and lakehouse architecture\n\nlike, it seems like there's way less hype now tham then and a way better product",
+          "upvotes": 18,
+          "replies": []
+        },
+        {
+          "author": "booyahtech",
+          "text": "Hype gets created when you simplify your consumers' experience. The way I look at it is that Snowflake found a niche when it started which was Cloud platform as a service. Now, MS already had a HUGE headstart but they dropped the ball because to achieve optimization on Azure data Warehouse, you had to figure out data distribution, workload management, resource groups etc. With Snowflake everything just worked without hassle.\n\nWe are hearing more and more about SF because at some point in their journey, SF realized they don't just want to provide cloud data warehouse services but become an E2E cloud platform of their own.\n\nAnd now we see their offerings such as Snowflake notebooks (ML workloads), Cortex Analyst (AI), Snowflake Intelligence, Document Intelligence and more. If your processed data already resides on their platform, it's understandable you get dazzled by these new offerings because it is easy to use all of them and even faster to get a POC out in front of the executives. Word gets spread and so does its popularity.\n\nAbout vendors lock-in, in my experience that will happen with companies with proprietary technologies.",
+          "upvotes": 6,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "ETL Developer to ??",
+      "author": "Careless-Cup5451",
+      "upvotes": 2,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1o02hrk/etl_developer_to/",
+      "posted_at": "2025-10-07T02:11:50+00:00",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Are you interested in transitioning into Data Engineering? Read our community guide: https://dataengineering.wiki/FAQ/How+can+I+transition+into+Data+Engineering\n\nI am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+          "upvotes": null,
+          "replies": []
+        },
+        {
+          "author": "PrestigiousAnt3766",
+          "text": "Dreadful. Here those roles are filled with mosly incompetent (data/it) people who became redundant.\n\nI can imagine it being stressful if you want to be in control. Because you are not and probably will be sidelines/ignored if possible.\n\nI think that there is a big need for better governance / steward people based on what I saw in my 15 years so far.   \n\nIf your friend is that he/she might be very valuable indeed.",
+          "upvotes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "I keep making mistakes that impact production jobs…losing confidence in my abilities",
+      "author": "eatdrinksleepp",
+      "upvotes": 10,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1o023we/i_keep_making_mistakes_that_impact_production/",
+      "posted_at": "2025-10-07T01:53:54+00:00",
+      "comments": [
+        {
+          "author": "knowledgebass",
+          "text": "Everyone makes mistakes and it is indeed hard to design tests that cover every edge case. You don't sound like you're doing too badly - at least you are conscientious and recognize that you can improve.\n\nYour manager sounds patient and helpful. I would bring up all your concerns with them and design a plan for how to address these issues. He will surely appreciate the fact that you are bringing this up directly and will work with you. I really don't want to suggest specifics for you, because he will know best what you can work on.\n\nGood luck!",
+          "upvotes": 10,
+          "replies": [
+            {
+              "author": "nature_and_grace",
+              "text": "Was going to comment but this person nailed it. Chin up, we are all making mistakes! Especially if it is new/challenging work.",
+              "upvotes": 1
+            }
+          ]
+        },
+        {
+          "author": "Phenergan_boy",
+          "text": "Shit happens boss, we live and we learn",
+          "upvotes": 4,
+          "replies": []
+        },
+        {
+          "author": "False-Egg-1386",
+          "text": "Everyone messes up early on, so don’t beat yourself up. Focus on smaller changes, add tests/logs/assertions, ask for peer reviews before you merge, and let your manager know you’re trying to build safer code. Track what kinds of mistakes you make and eventually you’ll make fewer. Confidence comes with progress.",
+          "upvotes": 1,
+          "replies": []
+        },
+        {
+          "author": "_Clobster_",
+          "text": "Do you have a mentor? As a junior, you need someone you can learn from. When your manger fixes these things, do they provide any feedback as to what changes were needed?\n\nAdditionally, did you take the time to review those changes?\n\nIt personally sounds to me like the issues run a bit deeper than you. Your manager is assigning dev tasks without a proper testing environment. You should be able to test in a mirror of your prod. If something is preventing this, then that is an issue that needs to be addressed. If there’s nothing preventing this, then that would be my priority.\n\nI’ll end this by saying… you are going to make mistakes, and that’s ok. Just learn from them.",
+          "upvotes": 0,
+          "replies": [
+            {
+              "author": "eatdrinksleepp",
+              "text": "I don’t really have a mentor, I would say my manager is the closest to a mentor that I have at my job.\n\nOur testing environments are usually way behind prod in terms of the data presence and accuracy (not sure how normal that is), so you have to sync everything with prod before you can successfully run any pipelines. A lot of this syncing is currently manual. We are currently working on making the syncing less of a pain but it is what it is for now.\n\nWhen something breaks, I usually find out myself or with his help and then I am the one to fix the bug in the code or the root issue. And then my manager jumps in to take care of any aftermath of the bug. I get to follow his steps and he keeps me involved but he ultimately does the “cleanup” himself.\n\nI get the part about making mistakes and learning from them but part of what worries me is that I don’t fully understand what my mistake is ? It seems like no matter how much I test, I am bound to miss something which will show up in prod. And it’s always something different so I am not entirely sure what to learn from this. Maybe to test more ? But again, I thought I tested properly this time but I still ran into an issue in prod…\n\nmaybe I need to have this conversation with my manager, but I also feel a bit hesitant about admitting to him that I am in fact messing up a lot, what if that’s used against me at some point. He is nice and very patient and helpful but at the end of the day, he is my boss so I am not entirely sure what should and should not be discussed with him.",
+              "upvotes": 1
+            }
+          ]
+        },
+        {
+          "author": "Informal_Pace9237",
+          "text": "Humbling yourself is the first step of growing in the right direction. I see you are just getting overwhelmed and need some tweaks in the process.\n\nI see some issues with your environment off the top of the bat.\n\nYou do not seem to have proper sandbox, dev, QA, UAT setup. As you are the data engineer you may want to set it up with data from prod and obfuscate the data while bringing it from prod to lower. Once you have the same structure etc on lower your troubleshooting will be effective and easy for every code written\n\nYou do not seem to have PR reviews where reviewers look at your code and review and comment before it gets merged.\n\nDoes your setup has QA's? That is an important part of the SDLC and cannot be missed\n\nWe do not ever PR to prod. That is a very bad design. We PR to dev/sandbox and test it. Once test passes we or team leads PR to QA branch where QA teams test functionality with their battery of tests. It goes on till code reaches release branch and gets deployed to Prod. It would have been thoroughly tested by then.\n\nYou do not seem to have real database personal at least not mentioned in your post. You need at least one DBA to handle issues by monitoring",
+          "upvotes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "Looking for resources on Spark performance tuning",
+      "author": "No_Beautiful3867",
+      "upvotes": 0,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1nzxrwy/looking_for_resources_on_spark_performance_tuning/",
+      "posted_at": "2025-10-06T22:38:23+00:00",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "You can find a list of community-submitted learning resources here: https://dataengineering.wiki/Learning+Resources\n\nI am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+          "upvotes": null,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "SSIS on databricks",
+      "author": "Upper_Pair",
+      "upvotes": 0,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1nzwm5s/ssis_on_databricks/",
+      "posted_at": "2025-10-06T21:50:53+00:00",
+      "comments": [
+        {
+          "author": "EffectiveClient5080",
+          "text": "Full rewrite in PySpark. SSIS is dead weight on Databricks. Spark jobs outperform CSV blobs every time. Seen teams try to bridge with ADF - just delays the inevitable.",
+          "upvotes": 8,
+          "replies": [
+            {
+              "author": "Nekobul",
+              "text": "You don't need Databricks for most of the data solutions out there. That means Databricks is destined to fail.",
+              "upvotes": -10
+            }
+          ]
+        },
+        {
+          "author": "Nekobul",
+          "text": "What do you mean \"moving to Databricks\" ? What are you moving?",
+          "upvotes": -3,
+          "replies": [
+            {
+              "author": "Upper_Pair",
+              "text": "Trying to move my reporting database into databricks ( so I have a standard way of querying / sharing my dBs , could be oracle , sql servers etc so far ) and then it will standardize the way I’m creating extract files for downstream systems etc",
+              "upvotes": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unexpected data from source with different type",
+      "author": "meet_me_at_seven",
+      "upvotes": 1,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1nztpo1/unexpected_data_from_source_with_different_type/",
+      "posted_at": "2025-10-06T20:03:53+00:00",
+      "comments": [
+        {
+          "author": "This-Sherbert-7932",
+          "text": "Use pydantic with schema validation?",
+          "upvotes": 0,
+          "replies": [
+            {
+              "author": "meet_me_at_seven",
+              "text": "ok, but there are different approaches for handling errors, right? fixing them straight in the source? sending it to a DLQ? Making data nullable?\n\nWhat I'm truly wondering is whether there is a best approach or it all depends on business rules",
+              "upvotes": 0
+            }
+          ]
+        },
+        {
+          "author": "Lba5s",
+          "text": "load unstructured data into raw schemas, then handle schema changes/drift in your warehouse",
+          "upvotes": 0,
+          "replies": [
+            {
+              "author": "Frequent_Worry1943",
+              "text": "U mean raw data? and what do u mean by handle in raw schemas?",
+              "upvotes": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Casual DE Meetups in the NYC area?",
+      "author": "jduran9987",
+      "upvotes": 7,
+      "url": "https://old.reddit.com/r/dataengineering/comments/1nzqt08/casual_de_meetups_in_the_nyc_area/",
+      "posted_at": "2025-10-06T18:16:37+00:00",
+      "comments": [
+        {
+          "author": "DavidFree",
+          "text": "I don't know of any but I'm interested",
+          "upvotes": 3,
+          "replies": [
+            {
+              "author": "jduran9987",
+              "text": "I would just start one on my own but unfortunately I suck at organizing things 😔",
+              "upvotes": 0
+            }
+          ]
+        },
+        {
+          "author": "Old-School8916",
+          "text": "create a group!",
+          "upvotes": 1,
+          "replies": [
+            {
+              "author": "jduran9987",
+              "text": "Believe me I've tried. None have taken off. But that's on me - I'm pretty terrible at organizing social groups/events.",
+              "upvotes": 0
+            }
+          ]
+        },
+        {
+          "author": "Reasonable-Sir7655",
+          "text": "Ethan Aaron does a “low-key data happy hour” about 1x per month at Flannery’s bar in Manhattan. It’s free and a casual time to drink beverages and chat data. Good mix of folks from all industries!\n\nNext one is Wednesday at 6pm!",
+          "upvotes": 4,
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
